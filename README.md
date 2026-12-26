@@ -1,7 +1,7 @@
 ## Hi there I'm Cristian De Avila 👋
 
 ## 💻 About Me  
-🎯 Frontend Developer (HTML5, CSS3, Javascript (ES2025), React19)
+🎯 FullStack Developer (Javascript (ES2025), React19, NextJs, NodeJs, SQL)
 
 🕹️ Geek and tech enthusiast   
 🎸 Music lover and guitarist  
